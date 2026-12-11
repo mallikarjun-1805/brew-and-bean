@@ -62,7 +62,31 @@
 
     <br><br>
 
+    <form class="form-box" id="contactForm"
+          action="https://formsubmit.co/el/xayaza"
+          method="POST">
 
+        <h2 class="gold-text">Send Us a Message</h2>
+
+        <input type="hidden" name="_subject" value="New enquiry from Era Cafe &amp; Restro website">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+
+        <label for="visitorName">Your Name</label>
+        <input id="visitorName" type="text" name="name" required placeholder="Enter your name">
+
+        <label for="visitorEmail">Email Address</label>
+        <input id="visitorEmail" type="email" name="email" required placeholder="Enter your email">
+
+        <label for="visitorSubject">Subject</label>
+        <input id="visitorSubject" type="text" name="subject" required placeholder="Enter subject">
+
+        <label for="visitorMessage">Your Message</label>
+        <textarea id="visitorMessage" name="message" required placeholder="Write your message"></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+
+    </form>
 
 </section>
 
