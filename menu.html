@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Menu | Brew & Bean</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">BREW <span>& BEAN</span></a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <div>
+        <p>MADE WITH PASSION</p>
+        <h1>Our Menu</h1>
+    </div>
+</section>
+
+<section class="section">
+
+    <div class="section-heading">
+        <p class="small-heading">EXPLORE OUR COLLECTION</p>
+        <h2>Crafted to <span class="gold-text">Perfection</span></h2>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-category="all" onclick="filterMenu('all')">All</button>
+        <button class="filter-btn" data-category="coffee" onclick="filterMenu('coffee')">Coffee</button>
+        <button class="filter-btn" data-category="cold" onclick="filterMenu('cold')">Cold Drinks</button>
+        <button class="filter-btn" data-category="dessert" onclick="filterMenu('dessert')">Desserts</button>
+    </div>
+
+    <div class="grid">
+
+        <div class="card menu-item" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85" alt="Espresso">
+            <div class="card-content">
+                <h3>Classic Espresso</h3>
+                <p>Rich and bold coffee.</p>
+                <span class="price">₹120</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=85" alt="Cappuccino">
+            <div class="card-content">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk foam.</p>
+                <span class="price">₹160</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Latte">
+            <div class="card-content">
+                <h3>Classic Latte</h3>
+                <p>Smooth coffee and creamy milk.</p>
+                <span class="price">₹170</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="cold">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Iced coffee">
+            <div class="card-content">
+                <h3>Iced Coffee</h3>
+                <p>Refreshing chilled coffee.</p>
+                <span class="price">₹180</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="cold">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Cold latte">
+            <div class="card-content">
+                <h3>Iced Latte</h3>
+                <p>Chilled espresso and milk.</p>
+                <span class="price">₹190</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="dessert">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate cake">
+            <div class="card-content">
+                <h3>Chocolate Cake</h3>
+                <p>Rich chocolate dessert.</p>
+                <span class="price">₹200</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="dessert">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Dessert">
+            <div class="card-content">
+                <h3>Special Dessert</h3>
+                <p>A delightful sweet treat.</p>
+                <span class="price">₹180</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="dessert">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85" alt="Bakery">
+            <div class="card-content">
+                <h3>Fresh Bakery</h3>
+                <p>Freshly baked selection.</p>
+                <span class="price">₹150</span>
+            </div>
+        </div>
+
+        <div class="card menu-item" data-category="cold">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=85" alt="Refreshing drink">
+            <div class="card-content">
+                <h3>Fresh Cooler</h3>
+                <p>A refreshing chilled beverage.</p>
+                <span class="price">₹140</span>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="center" style="margin-top:30px;color:#b9aa99;">
+        *All menu items and prices are sample demo content.
+    </p>
+
+</section>
+
+<footer>
+    <h2>BREW & BEAN</h2>
+    <p>© <span id="year"></span> Brew & Bean. Demo Website.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX">WhatsApp</a>
+<script src="script.js"></script>
+
+</body>
+</html>
