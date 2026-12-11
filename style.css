@@ -595,3 +595,148 @@ iframe {
         height: 260px;
     }
 }
+
+
+/* CONTACT PAGE - ERA CAFE & RESTRO */
+.contact-banner h1 {
+    max-width: 850px;
+    margin: 0 auto 12px;
+}
+.contact-banner-text {
+    color: #f5eee4;
+    font-size: 17px;
+}
+.contact-page .section-heading,
+.contact-map-section .section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+.contact-page .section-heading h2,
+.contact-map-section .section-heading h2 {
+    color: #f5eee4;
+    font-size: 34px;
+    margin: 8px 0;
+}
+.small-heading,
+.contact-label {
+    color: #c9a46a;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+.contact-card {
+    background: linear-gradient(145deg, #2b1e17, #201711);
+    border: 1px solid rgba(201,164,106,0.35);
+    padding: 30px 25px;
+    text-align: center;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+.contact-card:hover {
+    border-color: #c9a46a;
+    transform: translateY(-5px);
+}
+.contact-icon {
+    color: #c9a46a;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+.contact-card h3 {
+    color: #f5eee4;
+    font-size: 22px;
+    margin: 7px 0 12px;
+}
+.contact-card > p:not(.contact-label) {
+    color: #d0c3b5;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+.contact-link {
+    display: inline-block;
+    color: #e6bd7e;
+    border-bottom: 1px solid rgba(201,164,106,0.5);
+    padding: 7px 0;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+.contact-link:hover {
+    color: #fff;
+    border-color: #fff;
+}
+.hours-day {
+    color: #e6bd7e !important;
+    font-weight: bold;
+    margin-bottom: 14px !important;
+}
+.hours-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 1px solid rgba(201,164,106,0.2);
+    padding: 11px 0;
+    color: #d0c3b5;
+    font-size: 13px;
+    text-align: left;
+}
+.hours-row strong {
+    color: #f5eee4;
+    text-align: right;
+}
+.hours-note {
+    font-size: 12px !important;
+    margin-top: 8px;
+}
+.contact-map-section {
+    padding-top: 25px;
+}
+.contact-map {
+    max-width: 1100px;
+    margin: 0 auto;
+    border: 1px solid #59432d;
+    line-height: 0;
+}
+.contact-map iframe {
+    display: block;
+}
+.contact-map-action {
+    text-align: center;
+    margin-top: 25px;
+}
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .contact-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+@media (max-width: 600px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-card:last-child {
+        grid-column: auto;
+    }
+    .contact-page .section-heading h2,
+    .contact-map-section .section-heading h2 {
+        font-size: 27px;
+    }
+    .contact-card {
+        padding: 26px 20px;
+    }
+    .hours-row {
+        font-size: 12px;
+    }
+}
