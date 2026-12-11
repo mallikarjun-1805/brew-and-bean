@@ -371,21 +371,6 @@ form button {
 }
 
 
-/* 17. EVENTS */
-
-.event-box {
-    background-color: #281c16;
-    border-left: 4px solid #c9a46a;
-    padding: 25px;
-    margin-bottom: 20px;
-}
-
-.event-box h3 {
-    color: #c9a46a;
-    margin-bottom: 10px;
-}
-
-
 /* 18. CONTACT */
 
 .contact-info {
