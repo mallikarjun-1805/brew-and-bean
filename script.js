@@ -93,7 +93,7 @@ if (reservationForm) {
 
 
         const message =
-            "Hello Brew & Bean! I would like to enquire about a table reservation.\n\n" +
+            "Hello Era Cafe & Restro! I would like to enquire about a table reservation.\n\n" +
             "Name: " + name +
             "\nDate: " + date +
             "\nTime: " + time +
@@ -101,9 +101,9 @@ if (reservationForm) {
             "\n\nPlease let me know if a table is available.";
 
 
-        // Cafe owner's authorised WhatsApp number
+        // Cafe owner's WhatsApp number supplied for this website
 
-        const CAFE_WHATSAPP = "919270754631";
+        const CAFE_WHATSAPP = "919689679016";
 
 
         const whatsappURL =
