@@ -520,3 +520,93 @@ footer a {
     }
 
 }
+
+
+/* ERA CAFE & RESTRO - SITE-WIDE POLISH */
+
+.logo {
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: #c9a46a;
+    border: 1px solid #c9a46a;
+    padding: 7px 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-layout img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.about-layout h2 {
+    color: #c9a46a;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-layout p {
+    color: #d0c3b5;
+    margin-bottom: 18px;
+}
+
+iframe {
+    max-width: 100%;
+    border: 1px solid #59432d;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: row;
+        align-items: center;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 17px;
+        letter-spacing: 0.5px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #17120f;
+        padding: 18px;
+        border-top: 1px solid #59432d;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    header nav.show {
+        display: flex;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-layout img {
+        height: 260px;
+    }
+}
