@@ -118,25 +118,3 @@ if (reservationForm) {
     });
 
 }
-
-
-// 5. CONTACT FORM - DEMO
-
-const contactForm =
-    document.getElementById("contactForm");
-
-if (contactForm) {
-
-    contactForm.addEventListener("submit", function(event) {
-
-        event.preventDefault();
-
-        alert(
-            "Thank you! This is currently a demo contact form. Real message delivery will be configured before launch."
-        );
-
-        contactForm.reset();
-
-    });
-
-}
