@@ -740,3 +740,61 @@ iframe {
         font-size: 12px;
     }
 }
+
+
+/* SIMPLE CONTACT SECTION */
+.simple-contact-section {
+    padding-top: 15px;
+}
+.simple-contact-box {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 42px 25px;
+    text-align: center;
+    background: #211710;
+    border: 1px solid rgba(201,164,106,0.4);
+}
+.simple-contact-box h2 {
+    color: #f5eee4;
+    font-size: 32px;
+    margin: 10px 0;
+}
+.simple-contact-box > p:not(.small-heading) {
+    color: #d0c3b5;
+    line-height: 1.7;
+}
+.simple-contact-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 22px 0 12px;
+}
+.simple-contact-actions .btn {
+    display: inline-block;
+}
+.simple-contact-actions .simple-whatsapp-btn {
+    background: #25a85a;
+    border-color: #25a85a;
+    color: #fff;
+}
+.simple-contact-number {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+@media (max-width: 600px) {
+    .simple-contact-box {
+        padding: 32px 18px;
+    }
+    .simple-contact-box h2 {
+        font-size: 27px;
+    }
+    .simple-contact-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    .simple-contact-actions .btn {
+        width: 180px;
+        text-align: center;
+    }
+}
