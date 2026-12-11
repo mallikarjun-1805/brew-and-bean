@@ -1,15 +1,17 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Contact Era Cafe &amp; Restro | Ichalkaranji</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Era Cafe & Restro in Ichalkaranji. Find our location, opening hours, phone number and WhatsApp contact.">
+    <title>Contact | Era Cafe &amp; Restro</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
     <a href="index.html" class="logo">ERA <span>CAFE &amp; RESTRO</span></a>
-    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open navigation menu">☰</button>
     <nav id="navLinks">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
@@ -20,101 +22,87 @@
     </nav>
 </header>
 
-<section class="page-banner">
+<section class="page-banner contact-banner">
     <div>
-        <p>WE WOULD LOVE TO HEAR FROM YOU</p>
-        <h1>Contact Us</h1>
+        <p class="small-heading">WE'RE EASY TO FIND</p>
+        <h1>Visit Era Cafe &amp; Restro</h1>
+        <p class="contact-banner-text">Good food, coffee and moments are waiting for you.</p>
     </div>
 </section>
 
-<section class="section">
-
+<section class="section contact-page">
     <div class="section-heading">
-        <p class="small-heading">GET IN TOUCH</p>
-        <h2>Let's Start a <span class="gold-text">Conversation</span></h2>
-        <p>Contact Era Cafe &amp; Restro for enquiries and visits.</p>
+        <p class="small-heading">PLAN YOUR VISIT</p>
+        <h2>We'd Love to <span class="gold-text">Welcome You</span></h2>
+        <p>Find our location, check our opening hours or get in touch with us.</p>
     </div>
 
-    <div class="grid">
-
-        <div class="card-content center">
-            <h3>Our Location</h3>
-            <p>Era Cafe &amp; Restro</p>
+    <div class="contact-grid">
+        <article class="contact-card">
+            <div class="contact-icon">⌖</div>
+            <p class="contact-label">OUR LOCATION</p>
+            <h3>Find the Cafe</h3>
             <p>Radha Keshav Apartment, beside Kekiz Cake Shop, near Venkat Rao High School, Kagwade Mala, Ichalkaranji, Maharashtra 416115.</p>
-        </div>
+            <a class="contact-link" href="https://www.google.com/maps/search/?api=1&amp;query=Era%20Cafe%20%26%20Restro%2C%20Radha%20Keshav%20Apartment%2C%20Kagwade%20Mala%2C%20Ichalkaranji%2C%20Maharashtra%20416115" target="_blank" rel="noopener">Get Directions ↗</a>
+        </article>
 
-        <div class="card-content center">
-            <h3>Opening Hours</h3>
-            <p>Open daily</p>
-            <p>10:00 AM – 1:00 PM</p>
-            <p>2:30 PM – 10:00 PM</p>
-            <p><small>Closed daily from 1:00 PM to 2:30 PM.</small></p>
-        </div>
+        <article class="contact-card">
+            <div class="contact-icon">◷</div>
+            <p class="contact-label">OPENING HOURS</p>
+            <h3>When to Visit</h3>
+            <p class="hours-day">Open Daily</p>
+            <div class="hours-row"><span>Morning</span><strong>10:00 AM – 1:00 PM</strong></div>
+            <div class="hours-row"><span>Evening</span><strong>2:30 PM – 10:00 PM</strong></div>
+            <p class="hours-note">Afternoon break: 1:00 PM – 2:30 PM</p>
+        </article>
 
-        <div class="card-content center">
-            <h3>Contact</h3>
-            <p><a href="tel:+919689679016">+91 96896 79016</a></p>
-            <p><a href="https://wa.me/919689679016" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
-            <p><a href="mailto:mallikarjunsample17@gmail.com">mallikarjunsample17@gmail.com</a></p>
-        </div>
-
+        <article class="contact-card">
+            <div class="contact-icon">✆</div>
+            <p class="contact-label">GET IN TOUCH</p>
+            <h3>Contact the Cafe</h3>
+            <p>For enquiries and assistance, reach us by phone, WhatsApp or email.</p>
+            <a class="contact-link" href="tel:+919689679016">Call +91 96896 79016</a>
+            <a class="contact-link" href="https://wa.me/919689679016" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+            <a class="contact-link email-link" href="mailto:mallikarjunsample17@gmail.com">mallikarjunsample17@gmail.com</a>
+        </article>
     </div>
-
-    <br><br>
-
-    <form class="form-box" id="contactForm"
-          action="https://formsubmit.co/mallikarjunsample17@gmail.com"
-          method="POST">
-
-        <h2 class="gold-text">Send Us a Message</h2>
-
-        <input type="hidden" name="_subject" value="New enquiry from Era Cafe &amp; Restro website">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" style="display:none">
-
-        <label for="visitorName">Your Name</label>
-        <input id="visitorName" type="text" name="name" required placeholder="Enter your name">
-
-        <label for="visitorEmail">Email Address</label>
-        <input id="visitorEmail" type="email" name="email" required placeholder="Enter your email">
-
-        <label for="visitorSubject">Subject</label>
-        <input id="visitorSubject" type="text" name="subject" required placeholder="Enter subject">
-
-        <label for="visitorMessage">Your Message</label>
-        <textarea id="visitorMessage" name="message" required placeholder="Write your message"></textarea>
-
-        <button type="submit" class="btn">Send Message</button>
-
-    </form>
-
 </section>
 
-<section class="section center">
-    <p class="small-heading">FIND US</p>
-    <h2>Visit <span class="gold-text">Era Cafe &amp; Restro</span></h2>
-    <p>Radha Keshav Apartment, beside Kekiz Cake Shop, near Venkat Rao High School, Kagwade Mala, Ichalkaranji, Maharashtra 416115.</p>
-
-    <br>
-
-    <iframe
-        src="https://www.google.com/maps?q=Era%20Cafe%20%26%20Restro%2C%20Radha%20Keshav%20Apartment%2C%20beside%20Kekiz%20Cake%20Shop%2C%20near%20Venkat%20Rao%20High%20School%2C%20Kagwade%20Mala%2C%20Ichalkaranji%2C%20Maharashtra%20416115&output=embed"
-        width="100%"
-        height="350"
-        style="border:0;"
-        loading="lazy"
-        title="Map showing Era Cafe &amp; Restro in Ichalkaranji">
-    </iframe>
-
+<section class="section contact-map-section">
+    <div class="section-heading">
+        <p class="small-heading">FIND YOUR WAY</p>
+        <h2>Come Say <span class="gold-text">Hello</span></h2>
+        <p>We're located in Kagwade Mala, Ichalkaranji.</p>
+    </div>
+    <div class="contact-map">
+        <iframe
+            src="https://www.google.com/maps?q=Era%20Cafe%20%26%20Restro%2C%20Radha%20Keshav%20Apartment%2C%20beside%20Kekiz%20Cake%20Shop%2C%20near%20Venkat%20Rao%20High%20School%2C%20Kagwade%20Mala%2C%20Ichalkaranji%2C%20Maharashtra%20416115&amp;output=embed"
+            width="100%"
+            height="380"
+            style="border:0;"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map showing Era Cafe &amp; Restro in Ichalkaranji">
+        </iframe>
+    </div>
+    <div class="contact-map-action">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Era%20Cafe%20%26%20Restro%2C%20Ichalkaranji%2C%20Maharashtra%20416115" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
 </section>
 
 <footer>
-    <h2>BREW &amp; BEAN</h2>
+    <h2>ERA CAFE &amp; RESTRO</h2>
     <p>Where every cup tells a story.</p>
-    <p>© <span id="year"></span> Era Cafe &amp; Restro.</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <p>© <span id="year"></span> Era Cafe &amp; Restro. All rights reserved.</p>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
