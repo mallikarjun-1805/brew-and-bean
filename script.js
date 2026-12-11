@@ -1,6 +1,6 @@
 
 // ==================================
-// BREW & BEAN - JAVASCRIPT
+// ERA CAFE & RESTRO - JAVASCRIPT
 // ==================================
 
 
